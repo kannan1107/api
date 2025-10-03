@@ -20,7 +20,7 @@ app.use(cors())
 //     next();
 // });
 
-app.use(express.json({ limit: '10mb' }));
+// app.use(express.json({ limit: '10mb' }));
 
 
 // Custom JSON parser for debugging
